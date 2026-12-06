@@ -136,6 +136,24 @@
   .cg{background:linear-gradient(180deg,#f3efe5,#f8f6f0)}
   .cgbox{margin-top:40px;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.06)}
   .cgpic{aspect-ratio:16/8;background:#e4dfd2;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;color:#8a8270;font-size:17px;font-weight:700;text-align:center;padding:20px}
+  .cgpic.photo{padding:0;aspect-ratio:16/9}
+  .cgpic.photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .pack .pic img{width:100%;height:100%;object-fit:cover;display:block}
+  .lineup{margin-top:36px;background:var(--paper);border-radius:20px;padding:24px 22px}
+  .lineup h3{font-size:clamp(19px,3.6vw,23px);color:var(--forest)}
+  .lineup p{margin-top:8px;font-size:clamp(15px,2.8vw,17px);color:var(--sub);line-height:1.6}
+  .lrow{display:grid;grid-template-columns:70px 1fr;gap:10px;align-items:start;margin-top:16px}
+  .lrow b{color:var(--forest);font-size:16px;padding-top:6px}
+  .lrow small{display:block;font-size:11px;font-weight:600;color:var(--sub)}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chips span{background:#fff;border-radius:999px;padding:7px 13px;font-size:15px;font-weight:700;color:var(--ink)}
+  .chips span.hi{background:var(--leaf);color:#fff}
+  .lineup .sub{font-size:14px}
+  .lineup-link{display:inline-block;margin-top:10px;font-weight:700;color:var(--leaf);font-size:15px}
+  .deliv{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .deliv figure{margin:0;position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/9}
+  .deliv img{width:100%;height:100%;object-fit:cover;display:block}
+  .deliv figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 10px 8px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.7));color:#fff;font-size:14px;font-weight:700}
   .cgpic svg{width:64px;height:64px;stroke:#a39a84;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
   .cgbody{padding:clamp(22px,5vw,36px)}
   .flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:8px;align-items:center;text-align:center}
@@ -302,6 +320,12 @@
       <iframe src="https://www.youtube-nocookie.com/embed/MTnjo2qHoyE?rel=0" title="2026 한국블루베리연합회 전국세미나" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
     </div>
     <p class="video-cap">블루베리 농사의 미래, 500명 농부들이 예산에 모인 이유 (3분 2초)</p>
+    <div class="photos">
+      <figure><img src="assets/field1.jpg" alt="하비타 부스에서 피트모스를 살펴보는 농가" loading="lazy"></figure>
+      <figure><img src="assets/field2.jpg" alt="하비타 부스 상담" loading="lazy"></figure>
+      <figure><img src="assets/field3.jpg" alt="세미나에서 만난 농가들" loading="lazy"></figure>
+      <figure><img src="assets/field4.jpg" alt="하비타 부스 상담" loading="lazy"></figure>
+    </div>
   </div>
 </section>
 
@@ -313,23 +337,32 @@
     <p class="lead">화분 몇십 개를 채우는 농가부터 하우스 전체 배지를 바꾸는 농가까지, 필요한 양에 맞춰 고르실 수 있습니다.</p>
     <div class="packs">
       <div class="pack">
-        <div class="pic"><svg viewBox="0 0 120 140" aria-hidden="true"><path d="M22 18 Q60 8 98 18 L104 128 Q60 136 16 128 Z" fill="#f4f6f0" stroke="#4f8a35" stroke-width="3"/><path d="M28 70 Q60 56 92 70 L94 104 Q60 112 26 104 Z" fill="#8cc43f" opacity=".85"/><text x="60" y="48" text-anchor="middle" font-size="13" font-weight="900" fill="#1e3a2a" font-family="sans-serif">HAWITA</text></svg></div>
+        <div class="pic"><img src="assets/pack_bag.jpg" alt="하비타 프로페셔널 250리터 포대" loading="lazy"></div>
         <div class="txt">
-          <span class="tag">일반 포대</span>
+          <span class="tag">포대</span>
           <b>소량·보충용</b>
-          <ul><li>입자 <em>0~40mm</em></li><li>용량 <em class="tbd">확인 중</em></li><li>가격 <em class="tbd">확인 중</em></li></ul>
+          <ul><li>입자 <em>0~40mm</em></li><li>용량 <em>150L · 250L</em></li><li>가격 <em class="tbd">확인 중</em></li></ul>
         </div>
       </div>
       <div class="pack">
-        <div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><path d="M14 40 L70 18 L126 40 L126 96 L70 116 L14 96 Z" fill="#f2f2ee" stroke="#4f8a35" stroke-width="3" stroke-linejoin="round"/><path d="M14 40 L70 62 L126 40 M70 62 L70 116" fill="none" stroke="#4f8a35" stroke-width="3" stroke-linejoin="round"/><path d="M24 58 L60 72 M24 72 L60 86 M24 86 L60 100" stroke="#cfd6c4" stroke-width="2"/></svg></div>
+        <div class="pic"><img src="assets/pack_mega.jpg" alt="하비타 메가박스 대형 곤포" loading="lazy"></div>
         <div class="txt">
-          <span class="tag">압축 곤포</span>
+          <span class="tag">메가박스(MegaBoxx)</span>
           <b>대용량·농가용</b>
-          <ul><li>입자 <em>0~40mm</em></li><li>용량 <em class="tbd">확인 중</em></li><li>가격 <em class="tbd">확인 중</em></li></ul>
+          <ul><li>입자 <em>0~40mm</em></li><li>형태 <em>대형 곤포</em></li><li>가격 <em class="tbd">확인 중</em></li></ul>
         </div>
       </div>
     </div>
-    <p class="note">포장 규격과 가격은 수입 조건이 정해지면 안내합니다. 수량이 많으면 전화로 견적을 받아 보세요.</p>
+    <p class="note">가격은 수량과 지역에 따라 달라집니다. 수량이 많으면 전화로 견적을 받아 보세요.</p>
+
+    <div class="lineup">
+      <h3>하비타 화이트 피트 라인업</h3>
+      <p>모두 라트비아산 화이트 피트입니다. 블루베리에는 <b>분쇄형 0~40mm</b>를 권해 드립니다.</p>
+      <div class="lrow"><b>분쇄형<small>MILLED</small></b><div class="chips"><span>0~10mm</span><span>0~25mm</span><span class="hi">0~40mm · 블루베리 전용</span></div></div>
+      <div class="lrow"><b>블록형<small>BLOCK</small></b><div class="chips"><span>0~5mm</span><span>5~10mm</span><span>10~25mm</span><span>20~40mm</span></div></div>
+      <p class="sub">포장: 150L · 250L · 메가박스 &nbsp;|&nbsp; 입자가 다른 제품끼리 섞어 쓸 수 있습니다.</p>
+      <a class="lineup-link" href="assets/lineup.jpg" target="_blank" rel="noopener">제품 라인업 안내지 크게 보기 →</a>
+    </div>
   </div>
 </section>
 
@@ -353,7 +386,7 @@
     <h2>직접 섞기 번거롭다면,<br><em>참그로 블루킹</em></h2>
     <p class="lead">참그로는 하비타 피트모스를 받아 펄라이트와 섞은 블루베리 전용 혼합 상토 <b>블루킹</b>을 만드는 국내 공장입니다. 섞을 일손이 없거나 처음 배지를 준비하신다면 블루킹을 연결해 드립니다.</p>
     <div class="cgbox">
-      <div class="cgpic"><svg viewBox="0 0 64 64"><path d="M6 56 V26 L22 34 V26 L38 34 V14 H50 V56 Z M2 56 H62"/></svg>참그로 공장 사진 <span class="tbd">받는 중</span></div>
+      <div class="cgpic photo"><img src="assets/cg_factory.jpg" alt="참그로 공장 앞에서" loading="lazy"></div>
       <div class="cgbody">
         <div class="flow">
           <div><div class="dot" style="background:radial-gradient(circle at 35% 30%,#9b7451,#4a3220)"></div><b>하비타 피트모스</b><span>독일 하비타</span></div>
@@ -409,12 +442,12 @@
     <h2>제품 상세 정보</h2>
     <table class="spec">
       <tr><td>브랜드</td><td>HAWITA (독일 하비타 그룹)</td></tr>
-      <tr><td>원산지</td><td><span class="tbd">확인 중</span></td></tr>
-      <tr><td>원료</td><td><span class="tbd">확인 중</span></td></tr>
-      <tr><td>산도 (pH)</td><td><span class="tbd">확인 중</span></td></tr>
+      <tr><td>원산지</td><td>라트비아</td></tr>
+      <tr><td>원료</td><td>화이트 피트 100% (분쇄형)</td></tr>
+      <tr><td>산도 (pH)</td><td>2.8~3.5 (CaCl₂ 기준, 제조사 자료)</td></tr>
       <tr><td>입자 크기</td><td>0~40mm (블루베리 전용)</td></tr>
       <tr><td>비료 첨가</td><td><span class="tbd">확인 중</span></td></tr>
-      <tr><td>포장 단위</td><td><span class="tbd">확인 중</span></td></tr>
+      <tr><td>포장 단위</td><td>150L · 250L 포대, 메가박스(대형 곤포)</td></tr>
       <tr><td>수입·공급</td><td>제이엠커머스</td></tr>
     </table>
   </div>
@@ -431,6 +464,10 @@
       <li>배송비는 지역과 수량에 따라 달라집니다. 전화로 견적을 받아 보세요.</li>
       <li>압축 곤포는 무게가 있어 하차 장비가 필요할 수 있습니다 <span class="tbd">확인 중</span></li>
     </ul>
+    <div class="deliv">
+      <figure><img src="assets/deliv_truck.jpg" alt="트럭으로 농장에 도착한 하비타 피트모스" loading="lazy"><figcaption>농장까지 트럭으로 납품</figcaption></figure>
+      <figure><img src="assets/deliv_pallet.jpg" alt="농장에 내린 하비타 피트모스 팔레트" loading="lazy"><figcaption>팔레트째 하차</figcaption></figure>
+    </div>
   </div>
 </section>
 
@@ -482,7 +519,7 @@
 <footer>
   <div class="wrap">
     <b>하비타 피트모스</b><br>
-    수입·공급 제이엠커머스 · 문의 010-2727-7078<br>
+    수입·공급 제이엠커머스 · 문의 010-2727-7078 · 팩스 050-4094-7078<br>
     HAWITA는 독일 하비타 그룹의 브랜드입니다.
   </div>
 </footer>
@@ -495,7 +532,7 @@
 <script>
 /* ===== 설정: 포장 규격이 정해지면 채운다 =====
    예) { name:"일반 포대", liters:250 } — liters는 풀었을 때 부피 기준 */
-const PEAT_PACKS = [];
+const PEAT_PACKS = [{name:"250L 포대", liters:250}, {name:"150L 포대", liters:150}];
 /* ============================================ */
 
 const topBar=document.getElementById("top"),floating=document.getElementById("floating"),askSec=document.getElementById("ask");
